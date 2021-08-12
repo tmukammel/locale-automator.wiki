@@ -114,13 +114,13 @@ Given a software project code base which needs to have multiple locale support,
 ### V2.0
 
 > 1. System for Automatic, idempotent, unique locale key suggestion
->    > a. Suggest in code context
->    > b. Automatic suggestion
->    > b. Idempotent suggestion
+>    > a. Suggest in code context\
+>    > b. Automatic suggestion\
+>    > b. Idempotent suggestion\
 >    > b. Unique suggestion
 > 2. Coding ide extension for
->    > a. VSCode
->    > b. Android Studio
+>    > a. VSCode\
+>    > b. Android Studio\
 >    > c. Xcode
 
 ## Result:
