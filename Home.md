@@ -1,4 +1,4 @@
-# Welcome to the localebot wiki!
+# Welcome to the locale-automator wiki!
 
 A Localization automator bot
 
